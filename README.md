@@ -18,4 +18,4 @@ A collection of projects, experiments, and ideas I've brought to life. Some are 
 
 Always happy to connect, exchange ideas, or collaborate on something interesting.
 
-[linkedin](https://www.linkedin.com/in/hardiparikh/) · [email](mailto:hardiparikh2003@gmail.com)
+[linkedin](https://www.linkedin.com/in/hardiparikh/) · [email](mailto:hardiparikh2003@gmail.com) · [portfolio](https://hardi-website-nu.vercel.app/)
